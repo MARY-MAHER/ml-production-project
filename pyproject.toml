@@ -1,0 +1,32 @@
+[project]
+name = "ml-production-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MARY-MAHER", email = "marmoora0016@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "joblib>=1.6.0",
+    "pandas>=2.3.3",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.7.2",
+]
+
+[project.scripts]
+ml-production-project = "ml_production_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.9",
+    "pre-commit>=4.6.2",
+    "ruff>=0.17.7",
+]
